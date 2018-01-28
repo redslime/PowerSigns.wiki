@@ -1,3 +1,3 @@
 # Welcome to the PowerSigns wiki!
 Pages:
-* Limits
+* [Limits](https://github.com/hallopiu/PowerSigns/wiki/Limits)
